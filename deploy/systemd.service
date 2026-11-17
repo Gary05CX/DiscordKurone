@@ -10,11 +10,10 @@ Type=simple
 User=kurone
 Group=kurone
 WorkingDirectory=/opt/discordkurone/current
-EnvironmentFile=/etc/discordkurone/bot.env
 Environment=NODE_ENV=production
+EnvironmentFile=/etc/discordkurone/bot.env
 Environment=SPOOL_DIR=/var/lib/discordkurone/inbox
-Environment=BUN_RUNTIME_TRANSPILER_CACHE_PATH=/var/cache/discordkurone
-ExecStart=/usr/local/bin/bun src/index.ts
+ExecStart=/opt/discordkurone/current/bin/discord-bot run
 Restart=on-failure
 RestartSec=5s
 TimeoutStopSec=35s
